@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <title>التعاونية النسائية أسيف حديدة</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f8f4e6; color: #333; }
+        header { text-align: center; background: #d4a574; padding: 20px; border-radius: 10px; }
+        .product { margin: 20px 0; text-align: center; padding: 15px; background: white; border-radius: 10px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        img { max-width: 100%; height: auto; border-radius: 10px; }
+        footer { text-align: center; margin-top: 30px; padding: 15px; background: #8b4513; color: white; border-radius: 10px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>🌹 التعاونية النسائية أسيف حديدة 🌹</h1>
+        <p>قرية حديدة - آيت واسيف - قلعة مْگُونَة - تينغير</p>
+    </header>
+
+    <div class="product">
+        <h2>مربى الورد الدمشقي</h2>
+        <img src="https://shop.marocnatureculture.org/wp-content/uploads/2024/02/Conf-rose-1.jpg" alt="مربى الورد الدمشقي">
+        <p>منتج طبيعي 100% بدون مواد حافظة - طعم فريد من نوعه</p>
+    </div>
+
+    <div class="product">
+        <h2>ماء الورد العطري</h2>
+        <img src="https://shop.marocnatureculture.org/wp-content/uploads/sites/3/2024/02/Eau-de-rose-1.jpg" alt="ماء الورد">
+        <p>ماء ورد نقي للاستخدام اليومي والطبي</p>
+    </div>
+
+    <div class="product">
+        <h2>منتجاتنا الطبيعية</h2>
+        <img src="https://shop.marocnatureculture.org/wp-content/uploads/2024/02/Assif-Hdida-1.jpg" alt="التعاونية أسيف حديدة">
+        <p>كسكس تقليدي - نسيج يدوي - نباتات عطرية</p>
+    </div>
+
+    <footer>
+        <p>📞 تواصل معانا: <a href="mailto:shop@marocnatureculture.org" style="color: white;">shop@marocnatureculture.org</a></p>
+        <p>🛒 اطلب أونلاين: <a href="https://shop.marocnatureculture.org/categoria-prodotto/associazioni-cooperative-produttrici-ar/cooperativa-assif-hdida-ar/?lang=ar" style="color: white;">المتجر الرسمي</a></p>
+    </footer>
+</body>
+</html>
